@@ -1,1 +1,2 @@
-Arquitectura
+Para almacenar los datos de los usuarios se decidio utilizar MySql 5.5.  
+El Back-end esta desarrollado con Java utilizando NetBeans como plataforma y para el Front-end utilizamos JSF y Bootstrap. Para conectar la BD con Netbeans utilizamos JPA.
