@@ -8,4 +8,8 @@ El usuario debe acceder a la pantalla de Buscar una Farmacia. Una vez alli, debe
 
 Agregar un Producto al Carrito. 
 
-Una vez seleccionada una Farmacia, el usuario debe seleccionar los productos que desea de dicha Farmacia. Para ello, debe ir eligiendo de a un producto de la siguiente forma: elegir el producto que desea del listado al seleccionar el botón "Agregar a Carro"
+Una vez seleccionada una Farmacia, el usuario debe seleccionar los productos que desea de dicha Farmacia. Para ello, debe ir eligiendo de a un producto de la siguiente forma: elegir el producto que desea del listado al seleccionar el botón "Agregar a Carro". 
+
+Confirmar Compra y Recibir Confirmación.
+
+Una vez seleccionado todos los productos que desea de la farmacia, el usuario debe seleccionar la opción de Realizar Pedido, de esta forma enviara una notificación a la Farmacia con el pedido. Si la farmacia confirma el pedido, se le notificara al usuario mediante el envio de un email a su correo electronico vinculado a su cuenta.
