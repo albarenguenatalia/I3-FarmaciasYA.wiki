@@ -8,3 +8,4 @@ El usuario debe acceder a la pantalla de Buscar una Farmacia. Una vez alli, debe
 
 Agregar un Producto al Carrito. 
 
+Una vez seleccionada una Farmacia, el usuario debe seleccionar los productos que desea de dicha Farmacia. Para ello, debe ir eligiendo de a un producto de la siguiente forma: elegir el producto que desea del listado al seleccionar el botón "Agregar a Carro"
